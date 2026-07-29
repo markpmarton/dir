@@ -1,5 +1,7 @@
 al.essio.dev/pkg/shellescape v1.6.0 h1:NxFcEqzFSEVCGN2yq7Huv/9hyCEGVa/TncnOOBBeXHA=
 al.essio.dev/pkg/shellescape v1.6.0/go.mod h1:6sIqp7X2P6mThCQ7twERpZTuigpr6KbZWtls1U8I890=
+buf.build/gen/go/agntcy/oasf-sdk/grpc/go v1.6.2-20260703134920-dbfa1736bef5.1 h1:sAyadEwiuWJwFyinp8rYSuIahcf6Fz1FXRi4sHLA6CM=
+buf.build/gen/go/agntcy/oasf-sdk/grpc/go v1.6.2-20260703134920-dbfa1736bef5.1/go.mod h1:DDKXp2r9NNVQXwrysoKmG3WWpm2BCMgznw3ZpTINHuU=
 buf.build/gen/go/agntcy/oasf-sdk/protocolbuffers/go v1.36.11-20260703134920-dbfa1736bef5.1 h1:rHpSQqiZ/WGFRcye5ayIHreiWETaZeInxay31ZBO1KQ=
 buf.build/gen/go/agntcy/oasf-sdk/protocolbuffers/go v1.36.11-20260703134920-dbfa1736bef5.1/go.mod h1:EEQp9sY+88ieMjKf9W4Uf9t3X6qV1nHY0DcGOxsMlac=
 buf.build/gen/go/agntcy/oasf/protocolbuffers/go v1.36.11-20260721113505-cf7db8888586.1 h1:u4oirtbSNyYxSVi5EqYiHiouDPMlM6iskOKkdvU+edk=
